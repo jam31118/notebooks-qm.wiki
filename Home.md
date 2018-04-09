@@ -1,5 +1,4 @@
 # WIKI
 
-## [Design Princple](./plan)
 
 
